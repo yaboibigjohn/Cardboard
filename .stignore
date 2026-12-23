@@ -1,0 +1,4 @@
+// Syncthing: .git IS synced; locks and build output are not
+.git/*.lock
+.git/index.lock
+#include .gitignore
